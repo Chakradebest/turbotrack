@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "turbotrack"
+version = "1.1.0"
+name = "TurboTrack Camera Solver"
+tagline = "Fast GPU camera tracking and solving for VFX"
+maintainer = "TurboTrack contributors"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Tracking", "Camera", "Animation"]
+
+[permissions]
+files = "Reads footage, writes solve cache and installs solver dependencies"
+network = "Downloads PyTorch and OpenCV on first use"
